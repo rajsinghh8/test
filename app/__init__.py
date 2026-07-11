@@ -1,0 +1,1 @@
+"""Compatibility-friendly application package."""
